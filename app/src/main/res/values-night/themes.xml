@@ -1,0 +1,21 @@
+<resources>
+    <style name="Theme.CumpleWii.Starting" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:colorBackground">@color/CumpleWii_splash_system</item>
+        <item name="android:statusBarColor">@color/CumpleWii_splash_system</item>
+        <item name="android:navigationBarColor">@color/CumpleWii_splash_system</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+
+    <style name="Theme.CumpleWii" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">@color/CumpleWii_splash_system</item>
+        <item name="android:colorBackground">@color/CumpleWii_splash_system</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/CumpleWii_gold</item>
+        <item name="android:navigationBarColor">@color/CumpleWii_white</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

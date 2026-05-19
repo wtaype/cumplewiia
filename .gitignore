@@ -1,0 +1,44 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+**/build/
+*.iml
+
+# Android Studio / machine-local files
+.idea/
+local.properties
+
+# Firebase and signing secrets
+google-services.json
+**/google-services.json
+firebase.json
+keystore.properties
+signing.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.secret
+*.secrets
+
+# Environment files
+.env
+.env.*
+*.local
+
+# Generated binaries and reports
+*.apk
+*.aab
+*.ap_
+captures/
+lint-results*.html
+lint-results*.xml
+
+# Local design/reference exports copied from WiiHope
+Recursos/
+
+# OS noise
+Thumbs.db
+Desktop.ini

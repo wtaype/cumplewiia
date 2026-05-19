@@ -1,0 +1,9 @@
+<resources>
+    <color name="CumpleWii_green">#FFF8D1</color>
+    <color name="CumpleWii_green_light">#FFF8D1</color>
+    <color name="CumpleWii_splash_system">#FFFFFF</color>
+    <color name="CumpleWii_green_dark">#705D00</color>
+    <color name="CumpleWii_gold">#FFDA34</color>
+    <color name="CumpleWii_icon_yellow">#FFE100</color>
+    <color name="CumpleWii_white">#FFFFFF</color>
+</resources>
